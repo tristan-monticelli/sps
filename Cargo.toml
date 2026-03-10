@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/libsps-core",
+    "crates/libsps-encode",
+    "crates/libsps-decode",
+    "crates/libsps-wasm",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+libsps-core = { path = "crates/libsps-core" }
+libsps-decode = { path = "crates/libsps-decode" }
+bitflags = "2"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }

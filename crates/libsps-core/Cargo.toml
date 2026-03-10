@@ -1,0 +1,8 @@
+[package]
+name = "libsps-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bitflags = { workspace = true }
+xxhash-rust = { workspace = true }

@@ -1,0 +1,18 @@
+# Rust
+/target/
+Cargo.lock
+
+# WebAssembly build output
+/web/pkg/
+
+# Vite test
+/tests/vite-test/node_modules/
+/tests/vite-test/dist/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+package.json

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SPS Image Format — Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1rem; background: #f5f5f5; }
+    h1 { font-size: 1.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+    .card { background: #fff; border-radius: 8px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+    .card h2 { font-size: 1rem; margin: 0 0 0.5rem; }
+    .card p { font-size: 0.85rem; color: #666; margin: 0.25rem 0; }
+    spng-image { width: 100%; aspect-ratio: 3/2; background: #eee; border-radius: 4px; }
+    .square spng-image { aspect-ratio: 1; }
+  </style>
+</head>
+<body>
+  <h1>.SPS Image Format — Demo</h1>
+  <p>Progressive streaming images decoded in WebAssembly. Hover to download as PNG.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Landscape (q85)</h2>
+      <spng-image src="landscape.sps" alt="Canal de Martigues">
+        <noscript><p>Enable JavaScript to view this image.</p></noscript>
+      </spng-image>
+      <p>1880x1253, YCbCr 4:2:0, DC layer 4 KB</p>
+    </div>
+
+    <div class="card">
+      <h2>Portrait (q85)</h2>
+      <spng-image src="portrait.sps" alt="Team meeting">
+        <noscript><p>Enable JavaScript to view this image.</p></noscript>
+      </spng-image>
+      <p>3840x2560, YCbCr 4:2:0, DC layer 6 KB</p>
+    </div>
+
+    <div class="card">
+      <h2>Texture (q85)</h2>
+      <spng-image src="texture.sps" alt="Solar panels closeup">
+        <noscript><p>Enable JavaScript to view this image.</p></noscript>
+      </spng-image>
+      <p>940x624, YCbCr 4:2:0, DC layer 4 KB</p>
+    </div>
+
+    <div class="card square">
+      <h2>Illustration (q85)</h2>
+      <spng-image src="illustration.sps" alt="Fruits mosaic">
+        <noscript><p>Enable JavaScript to view this image.</p></noscript>
+      </spng-image>
+      <p>2048x2048, YCbCr 4:2:0, ratio 22%</p>
+    </div>
+  </div>
+
+  <script type="module">
+    import './spng-image.js';
+  </script>
+</body>
+</html>

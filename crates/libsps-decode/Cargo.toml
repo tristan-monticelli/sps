@@ -1,0 +1,13 @@
+[package]
+name = "libsps-decode"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+libsps-core = { workspace = true }
+image = { version = "0.25", default-features = false, features = ["png"] }
+clap = { version = "4", features = ["derive"] }
+
+[[bin]]
+name = "sps-layers"
+path = "src/layers.rs"

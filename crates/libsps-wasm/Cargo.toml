@@ -1,0 +1,12 @@
+[package]
+name = "libsps-wasm"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+libsps-core = { workspace = true }
+libsps-decode = { workspace = true }
+wasm-bindgen = "0.2"
